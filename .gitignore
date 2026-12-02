@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+client_dir/
+server_dir/
+*.pcapng
+.DS_Store

@@ -8,7 +8,7 @@ s = socket.socket(socket.AF_INET, socket.SOCK_STREAM) # s: serverSocket  # TCP�
 # 綁定 開始監聽
 s.bind((HOST, PORT))
 s.listen(2)
-print(f'Server at {HOST}:{PORT}, wait for connention...')
+print(f'Server at {HOST}:{PORT}, wait for connection...')
 
 while True:
     # 接受 client端 連線
@@ -41,4 +41,4 @@ while True:
 
     # 關閉當前客戶端的連線 Socket
     conn.close()
-    print('client connention end')
+    print('client connection end')
